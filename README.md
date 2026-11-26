@@ -42,6 +42,18 @@ stack:
   <img src="https://skillicons.dev/icons?i=cpp,go,py,ts,react,docker,git,github" alt="Tools and tech">
 </p>
 
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,figma,ps,pr" alt="VS Code, Figma, Photoshop, Premiere Pro">
+</p>
+
+---
+
+### Contribution graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Lord-OfShadows&theme=github-compact&hide_border=true&area=true" alt="Contribution graph" width="100%">
+</p>
+
 ---
 
 ### What I'm up to
