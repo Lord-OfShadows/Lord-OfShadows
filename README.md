@@ -49,7 +49,6 @@ stack:
 ### What I'm up to
 
 - Hardening GFS: persistent metadata, fixing read stalls on a just-died replica, pipelined writes
-- Studying compiler design
 - Solving problems on Codeforces and preparing for SDE interviews
 - Exploring RAG / GenAI for my next ML project
 - Open to fresher backend and systems roles
